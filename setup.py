@@ -3,7 +3,7 @@ import os
 from glob import glob
 
 
-package_name = "turtlebot_pkg"
+package_name = "seafox_pkg"
 
 setup(
     name=package_name,
@@ -26,8 +26,8 @@ setup(
     tests_require=["pytest"],
     entry_points={
         "console_scripts": [
-            "send_coords = turtlebot_pkg.send_coords:main",
-            "turtle_go_to_coords = turtlebot_pkg.turtle_go_to_coords:main",
+            # "send_coords = turtlebot_pkg.send_coords:main",
+            # "turtle_go_to_coords = turtlebot_pkg.turtle_go_to_coords:main",
         ],
     },
 )
