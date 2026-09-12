@@ -25,5 +25,6 @@ ros2 launch seafox_pkg project.launch.py
 ```bash
 ros2 topic list
 ros2 topic echo <nombre_del_topico>
-ros2 topic node
+ros2 node list
+ros topic info <nombre_del_topico> --verbose
 ```
