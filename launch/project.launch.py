@@ -4,9 +4,9 @@ from launch_ros.actions import Node
 
 def generate_launch_description():
 
-    turtle_go_to_node = Node(
-        package="turtlebot_pkg",
-        executable="turtle_go_to_coords",
+    subscriber_node = Node(
+        package="seafox_pkg",
+        executable="Subscriber_Node",
     )
 
     turtlesim = Node(
@@ -18,7 +18,7 @@ def generate_launch_description():
 
     return LaunchDescription(
         [
-            # send_coords_node,
+            subscriber_node,
             turtlesim,
         ]
     )

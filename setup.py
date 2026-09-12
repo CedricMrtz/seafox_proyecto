@@ -28,6 +28,7 @@ setup(
         "console_scripts": [
             # "send_coords = turtlebot_pkg.send_coords:main",
             # "turtle_go_to_coords = turtlebot_pkg.turtle_go_to_coords:main",
+            "Subscriber_Node = seafox_pkg.a:main",
         ],
     },
 )
